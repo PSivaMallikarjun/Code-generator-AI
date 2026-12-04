@@ -1,0 +1,6 @@
+customer_id,name,segment,region,created_at
+C001,Avery Shah,enterprise,North America,2025-01-15
+C002,Jordan Lee,mid_market,Europe,2025-02-02
+C003,Casey Morgan,enterprise,Asia Pacific,2025-03-19
+C004,Taylor Kim,small_business,North America,2025-04-04
+C005,Riley Patel,mid_market,Europe,2025-05-21

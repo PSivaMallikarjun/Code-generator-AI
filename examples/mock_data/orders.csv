@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,status,amount_usd
+O1001,C001,2025-06-01,completed,12400.00
+O1002,C002,2025-06-03,completed,3200.00
+O1003,C003,2025-06-08,pending,8700.00
+O1004,C001,2025-06-12,completed,4600.00
+O1005,C004,2025-06-18,cancelled,950.00
+O1006,C005,2025-06-22,completed,5100.00
+O1007,C003,2025-06-25,completed,2300.00
